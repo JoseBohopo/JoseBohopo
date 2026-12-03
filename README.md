@@ -11,6 +11,20 @@ I focus on creating reliable, maintainable and accessible frontend solutions. My
 
 I enjoy solving complex problems, improving existing codebases and making pragmatic technical decisions.
 
+## Product Collaboration
+
+I believe building great products goes beyond writing code. I enjoy collaborating with cross-functional teams to turn user needs and business requirements into effective frontend solutions.
+
+Throughout my experience, I've worked closely with:
+
+- **UX/UI Designers:** Collaborating on user flows, usability, accessibility and design implementation.
+- **Product Owners & Stakeholders:** Understanding business goals, discussing requirements and aligning technical solutions with product expectations.
+- **Backend Engineers:** Defining API contracts, coordinating integrations and addressing technical challenges across the stack.
+- **QA Engineers:** Reviewing acceptance criteria, identifying edge cases and ensuring quality throughout the development process.
+- **Users & Product Teams:** Considering user feedback and real-world usage to improve functionality and overall experience.
+
+I value clear communication, shared ownership and pragmatic technical decisions to help deliver products that meet both user needs and business objectives.
+
 ## Technical Skills
 
 - **Languages:** JavaScript, TypeScript, HTML, CSS
