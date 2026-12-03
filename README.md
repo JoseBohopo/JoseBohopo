@@ -5,7 +5,7 @@
 
 ### Frontend Engineer | React, TypeScript & Web Architecture
 
-I'm a Frontend Engineer with 5+ years of experience building and maintaining web applications.
+I'm a Frontend Engineer with 5+ years of experience building, maintaining and evolving web applications.
 
 I focus on creating reliable, maintainable and accessible frontend solutions. My experience includes React, TypeScript, component architecture, microfrontends and automated testing.
 
@@ -17,13 +17,13 @@ I believe building great products goes beyond writing code. I enjoy collaboratin
 
 Throughout my experience, I've worked closely with:
 
-- **UX/UI Designers:** Collaborating on user flows, usability, accessibility and design implementation.
-- **Product Owners & Stakeholders:** Understanding business goals, discussing requirements and aligning technical solutions with product expectations.
-- **Backend Engineers:** Defining API contracts, coordinating integrations and addressing technical challenges across the stack.
-- **QA Engineers:** Reviewing acceptance criteria, identifying edge cases and ensuring quality throughout the development process.
-- **Users & Product Teams:** Considering user feedback and real-world usage to improve functionality and overall experience.
+- **UX/UI Designers:** Discussing user flows, exploring implementation alternatives and contributing to usability and accessibility decisions.
+- **Product Owners & Stakeholders:** Clarifying requirements, understanding business needs and providing technical input during feature definition.
+- **Backend Engineers:** Coordinating API integrations, understanding data requirements and requesting changes when needed to support frontend functionality.
+- **QA Engineers:** Reviewing acceptance criteria, validating implementations and working together to ensure delivered features meet expectations.
+- **Users & Product Teams:** Following features after release, considering feedback and identifying opportunities for improvement.
 
-I value clear communication, shared ownership and pragmatic technical decisions to help deliver products that meet both user needs and business objectives.
+I value clear communication, shared responsibility and pragmatic technical decisions throughout the product development process.
 
 ## Technical Skills
 
@@ -32,22 +32,31 @@ I value clear communication, shared ownership and pragmatic technical decisions 
 - **Architecture:** Microfrontends, reusable component libraries
 - **State Management:** Zustand
 - **Testing:** Vitest, Testing Library, Playwright
-- **Tools:** Git, GitHub Actions, Vite
+- **Tools & CI/CD:** Git, GitHub Actions, Vite
 - **Additional:** AI-assisted development
 
-## Featured Project
+## Featured Projects
 
 ### Text List App
 
-A task management application built with React, TypeScript and Zustand.
+An accessible task management application built with React, TypeScript and Zustand, with a focus on data integrity and maintainable frontend architecture.
 
 - Keyboard navigation and focus management
 - Undo history with persistent snapshots
-- Local data persistence and validation
-- Cross-browser E2E testing with Playwright
+- IndexedDB persistence and data validation
+- Cross-tab synchronization and stale-write protection
+- Authentication and account workspaces
+- Guest task transfer to an account
+- Unit and cross-browser E2E testing with Playwright
 - Automated CI checks with GitHub Actions
 
-🔗 [Live Demo](https://text-list-app.netlify.app/) · [Source Code](https://github.com/JoseBohopo/text-list-app-react)
+[Live Demo](https://text-list-app.netlify.app/) · [Source Code](https://github.com/JoseBohopo/text-list-app-react)
+
+### GreenOps Dashboard
+
+A dashboard exploring the estimated environmental impact of digital usage through data visualization and actionable insights.
+
+[Source Code](https://github.com/JoseBohopo/GreenOps-Dashboard)
 
 ## Professional Experience
 
@@ -55,6 +64,15 @@ A task management application built with React, TypeScript and Zustand.
 - **PrimelT / Idealista** — Frontend Developer
 - **Babel / SICE** — Frontend Developer
 - **Soamee / Adobe** — Frontend Developer
+
+Some areas I've contributed to:
+
+- End-to-end frontend feature delivery, from technical refinement and implementation to testing and production release.
+- Design and development of reusable component libraries distributed through internal npm packages.
+- Microfrontend architectures and shared frontend solutions.
+- Progressive migration of a production application from React 16 and JavaScript to React 18 and TypeScript.
+- Code reviews, technical documentation and implementation guides to support code quality and maintainability.
+- Automated testing and performance validation.
 
 ## Languages
 
